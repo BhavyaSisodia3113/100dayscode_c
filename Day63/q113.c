@@ -1,0 +1,20 @@
+#include <stdio.h>
+
+int main() {
+    int arr[] = {10, 5, 4, 3, 48, 6, 2, 33, 53, 10};
+    int n = 10, k = 4, temp;
+
+    for (int i = 0; i < n - 1; i++) {
+        for (int j = i + 1; j < n; j++) {
+            if (arr[i] > arr[j]) {
+                temp = arr[i];
+                arr[i] = arr[j];
+                arr[j] = temp;
+            }
+        }
+    }
+
+    printf("%d", arr[k - 1]);
+
+    return 0;
+}
